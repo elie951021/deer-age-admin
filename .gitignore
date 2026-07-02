@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.local
+data/admin-credentials.json
+data/train.csv
+data/outputs/
+data/checkpoints/
+*.log
